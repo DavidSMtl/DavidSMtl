@@ -1,16 +1,93 @@
-## Hi there 👋
 
-<!--
-**DavidSMtl/DavidSMtl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# David Suárez Martel
 
-Here are some ideas to get you started:
+### Computer Engineer | MSc Internet of Things @ UPM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Engineer currently pursuing a Master's degree in **Internet of Things at Universidad Politécnica de Madrid (UPM)**.
+
+My interests focus on the intersection of software development, connected devices and intelligent systems. I enjoy working on projects involving embedded systems, IoT architectures, artificial intelligence and cloud computing.
+
+---
+
+## About me
+
+- Master's student in Internet of Things at UPM.
+- Computer Engineering graduate from ULPGC.
+- Erasmus experience at Technical University of Varna.
+- Former AI Engineering Intern at Inerza (Grupo Inetel).
+- Interested in IoT, embedded software, AI and distributed systems.
+- Open to part-time opportunities and industry-linked projects.
+
+## Technical skills
+
+**Programming**
+- C
+- Python
+- Java
+
+**IoT & Embedded Systems**
+- ESP32
+- Zephyr RTOS
+- MQTT
+- Sensors and telemetry
+
+**Cloud & Infrastructure**
+- AWS
+- Docker
+- Linux
+- Apache Kafka
+
+**Artificial Intelligence**
+- Local LLMs
+- Ollama
+- Retrieval-Augmented Generation (RAG)
+
+**Tools**
+- Git
+- GitHub
+
+## Featured projects
+
+### Drone Telemetry System
+Development of drivers and telemetry modules for collecting physical sensor data using an ESP32 and Zephyr RTOS.
+
+**Technologies:** C, ESP32, Zephyr RTOS, sensors, telemetry.
+
+### AccessBus
+IoT project combining mobile application development and MQTT-based communications.
+
+**Technologies:** MQTT, mobile development, IoT.
+
+### Intelligent Document Retrieval System
+Development of a conversational system for querying document collections using natural language processing.
+
+**Technologies:** Python, NLP, POS tagging, RAG.
+
+---
+
+## Education
+
+- **MSc in Internet of Things** — Universidad Politécnica de Madrid (UPM) | 2026–2027
+- **BSc in Computer Engineering** — Universidad de Las Palmas de Gran Canaria (ULPGC) | 2022–2026
+- **Erasmus Exchange** — Technical University of Varna | 2024–2025
+
+## Experience
+
+**AI Engineering Intern — Inerza / Grupo Inetel**
+
+September 2025 – December 2025
+
+Worked on local generative AI solutions using Python and locally deployed language models.
+
+---
+
+## Languages
+
+- Spanish: Native
+- English: B2
+
+## Contact
+
+- **LinkedIn:** https://www.linkedin.com/in/david-suarez-martel-76713039a/
+- **GitHub:** https://github.com/DavidSMtl
+- **Portfolio:** https://davidsmtl.github.io
