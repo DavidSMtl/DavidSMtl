@@ -14,14 +14,14 @@ My interests focus on the intersection of software development, connected device
 - Master's student in Internet of Things at UPM.
 - Computer Engineering graduate from ULPGC.
 - Erasmus experience at Technical University of Varna.
-- Former AI Engineering Intern at Inerza (Grupo Inetel).
+- AI Engineering Intern at Inerza (curricular internships).
 - Interested in IoT, embedded software, AI and distributed systems.
 - Open to part-time opportunities and industry-linked projects.
 
 ## Technical skills
 
 **Programming**
-- C
+- C/C++
 - Python
 - Java
 
@@ -41,6 +41,7 @@ My interests focus on the intersection of software development, connected device
 - Local LLMs
 - Ollama
 - Retrieval-Augmented Generation (RAG)
+- Computer Vision
 
 **Tools**
 - Git
